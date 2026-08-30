@@ -5,8 +5,7 @@ Closed-loop validation of the adapted-momentum integral speed controller.
 Produces FIGURE 4 and reproduces TABLE II of
 
     M. Munoz-Arias, L. M. Esquivel-Sancho and D. del Puerto-Flores,
-    "An Adapted-Momentum Port-Hamiltonian Speed Controller for
-     Compressed-Air Engines,"
+    "Energy-Based Speed Regulation of Compressed-Air Engines,"
     IEEE Transactions on Control Systems Technology (submitted).
 
 ----------------------------------------------------------------------------

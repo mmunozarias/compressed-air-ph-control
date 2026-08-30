@@ -1,10 +1,10 @@
-# Compressed-Air Wankel Drive-Train: Port-Hamiltonian Speed Control
+# Energy-Based Speed Regulation of Compressed-Air Engines
 
 Simulation code for
 
 > M. Munoz-Arias, L. M. Esquivel-Sancho and D. del Puerto-Flores,
-> "An Adapted-Momentum Port-Hamiltonian Speed Controller for Compressed-Air
-> Engines," *IEEE Transactions on Control Systems Technology* (submitted).
+> "Energy-Based Speed Regulation of Compressed-Air Engines,"
+> *IEEE Transactions on Control Systems Technology* (submitted).
 
 The scripts here regenerate **Figure 3** and **Figure 4** of the paper and print
 every number quoted in Section V and Table II, so the results can be checked

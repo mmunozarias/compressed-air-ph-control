@@ -4,8 +4,7 @@ cae_model.py
 Shared parameters and dynamics for the compressed-air Wankel drive-train.
 
     M. Munoz-Arias, L. M. Esquivel-Sancho and D. del Puerto-Flores,
-    "An Adapted-Momentum Port-Hamiltonian Speed Controller for
-     Compressed-Air Engines,"
+    "Energy-Based Speed Regulation of Compressed-Air Engines,"
     IEEE Transactions on Control Systems Technology (submitted).
 
 This module holds the physics and nothing else. It draws no figures and has

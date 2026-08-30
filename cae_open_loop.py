@@ -4,8 +4,7 @@ cae_open_loop.py
 Open-loop three-chamber simulation. Produces FIGURE 3 of
 
     M. Munoz-Arias, L. M. Esquivel-Sancho and D. del Puerto-Flores,
-    "An Adapted-Momentum Port-Hamiltonian Speed Controller for
-     Compressed-Air Engines,"
+    "Energy-Based Speed Regulation of Compressed-Air Engines,"
     IEEE Transactions on Control Systems Technology (submitted).
 
 and prints every number quoted in Section V-A.
